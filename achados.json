@@ -1,5 +1,36 @@
 [
   {
+    "numero": 182,
+    "slug": "bandeja-bambu-pes-dobraveis",
+    "titulo": "Bandeja de café da manhã na cama em bambu com pés dobráveis",
+    "categoria": "casa",
+    "resumo": "Ofertas úteis para casa: bandeja de bambu com pés dobráveis para o café da manhã na cama",
+    "fatos": [
+      "Bandeja retangular de bambu com borda baixa nos quatro lados, uma alça vazada em cada lado menor e quatro pés",
+      "Mede 50 cm de comprimento, 30 cm de largura e 22,5 cm de altura",
+      "Os pés dobram por baixo da bandeja, para guardar",
+      "Na ficha do anúncio, consta que não vai à lava-louças",
+      "Marca Kururuá",
+      "No Mercado Livre, tem nota 4,8 com mais de 4 mil opiniões e mais de 10 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/11zabVr"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg",
+      "foto-6.jpg"
+    ],
+    "publicado": "2026-11-30T12:05:28.479Z",
+    "gancho": "Bandeja na cama com café da manhã pronto."
+  },
+  {
     "numero": 181,
     "slug": "saia-midi-sarja-fenda",
     "titulo": "Saia midi de sarja com cintura alta e fenda frontal",
@@ -57,7 +88,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T11:10:44.434Z",
-    "gancho": "Sandália plataforma com anel dourado no dedão."
+    "gancho": "Sandália plataforma com anel dourado no dedão.",
+    "postagens": [
+      "2026-12-18T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 179,
@@ -88,7 +124,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T11:07:12.811Z",
-    "gancho": "Jaquetinha corta-vento: fecha, põe o capuz e pronto."
+    "gancho": "Jaquetinha corta-vento: fecha, põe o capuz e pronto.",
+    "postagens": [
+      "2026-12-18T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 178,
@@ -118,7 +159,7 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T10:59:00.578Z",
-    "gancho": "Labirinto na ração: ele cata grão por grão."
+    "gancho": "Labirinto na ração: ele cata grão por grão!"
   },
   {
     "numero": 177,
@@ -151,7 +192,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T10:53:57.239Z",
-    "gancho": "O espaço: 10,3 litros, segundo o anúncio."
+    "gancho": "O espaço: 10,3 litros, segundo o anúncio.",
+    "postagens": [
+      "2026-12-19T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 176,
@@ -180,7 +226,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-11-28T10:51:26.850Z",
-    "gancho": "Vestido longo pronto pro verão, de saia rodada."
+    "gancho": "Vestido longo pronto pro verão, de saia rodada.",
+    "postagens": [
+      "2026-12-19T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 175,
@@ -211,7 +262,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T10:45:27.926Z",
-    "gancho": "Clutch de glitter que vira bolsa de ombro."
+    "gancho": "Clutch de glitter que vira bolsa de ombro.",
+    "postagens": [
+      "2026-12-20T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 174,
@@ -275,7 +331,7 @@
     "publicado": "2026-11-26T15:54:26.900Z",
     "gancho": "Cumbucas bicolor de cerâmica, com 400 ml cada, segundo o anúncio.",
     "postagens": [
-      "2026-12-15T14:10:00.000Z"
+      "2026-12-15T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -309,7 +365,7 @@
     "publicado": "2026-11-26T15:59:32.524Z",
     "gancho": "Organizadores de acrílico que você monta do seu jeito.",
     "postagens": [
-      "2026-12-12T14:10:00.000Z"
+      "2026-12-13T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -380,7 +436,7 @@
     "publicado": "2026-11-26T16:03:04.280Z",
     "gancho": "Apoio de pés que gruda no chão.",
     "postagens": [
-      "2026-12-15T21:10:00.000Z"
+      "2026-12-17T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -416,7 +472,7 @@
     "publicado": "2026-11-26T16:01:46.705Z",
     "gancho": "Essa escova sai cheia de pelo.",
     "postagens": [
-      "2026-12-13T14:10:00.000Z"
+      "2026-12-08T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -451,7 +507,7 @@
     "publicado": "2026-11-26T16:00:51.851Z",
     "gancho": "Dois óculos quadrados no mesmo kit.",
     "postagens": [
-      "2026-12-13T21:10:00.000Z"
+      "2026-12-16T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -486,7 +542,7 @@
     "publicado": "2026-11-26T15:57:52.646Z",
     "gancho": "Potes de acrílico cristal que se empilham.",
     "postagens": [
-      "2026-12-14T14:10:00.000Z"
+      "2026-12-14T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -552,7 +608,7 @@
     "publicado": "2026-11-26T16:02:06.502Z",
     "gancho": "Porta-joias de três andares.",
     "postagens": [
-      "2026-12-16T14:10:00.000Z"
+      "2026-12-16T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -618,7 +674,7 @@
     "publicado": "2026-11-26T16:02:46.489Z",
     "gancho": "Cropped tomara que caia e saia longa com fenda.",
     "postagens": [
-      "2026-12-16T21:10:00.000Z"
+      "2026-12-13T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -724,7 +780,7 @@
     "publicado": "2026-11-26T11:17:58.140Z",
     "gancho": "Nunca compre tênis plataforma sem olhar a sola.",
     "postagens": [
-      "2026-12-08T21:10:00.000Z"
+      "2026-12-10T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -760,7 +816,7 @@
     "publicado": "2026-11-26T11:06:51.604Z",
     "gancho": "Cama nuvem pro gato.",
     "postagens": [
-      "2026-12-09T14:10:00.000Z"
+      "2026-12-07T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -830,7 +886,7 @@
     "publicado": "2026-11-25T10:41:31.112Z",
     "gancho": "Bolsa meia-lua de palha sintética, com forro de cordão.",
     "postagens": [
-      "2026-12-07T21:10:00.000Z"
+      "2026-12-09T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -936,7 +992,7 @@
     "publicado": "2026-11-25T10:21:43.244Z",
     "gancho": "Nunca compre prato sem olhar isso: o tamanho.",
     "postagens": [
-      "2026-12-10T14:10:00.000Z"
+      "2026-12-11T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1205,7 +1261,7 @@
     "publicado": "2026-11-23T11:23:43.068Z",
     "gancho": "Look de festa pronto!",
     "postagens": [
-      "2026-12-17T21:10:00.000Z"
+      "2026-12-15T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1242,7 +1298,7 @@
     "publicado": "2026-11-23T11:17:30.093Z",
     "gancho": "Look pronto com esse saltinho de laço!",
     "postagens": [
-      "2026-12-14T21:10:00.000Z"
+      "2026-12-14T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1351,7 +1407,7 @@
     "publicado": "2026-11-19T09:18:22.400Z",
     "gancho": "A inicial do seu nome na necessaire!",
     "postagens": [
-      "2026-11-29T21:10:00.000Z"
+      "2026-11-29T21:10:41.059Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1386,7 +1442,7 @@
     "publicado": "2026-11-18T10:32:24.712Z",
     "gancho": "Capivara no pé!",
     "postagens": [
-      "2026-12-11T14:10:00.000Z"
+      "2026-12-12T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1423,7 +1479,7 @@
     "publicado": "2026-11-18T10:27:04.357Z",
     "gancho": "Look pronto!",
     "postagens": [
-      "2026-11-28T14:10:00.000Z"
+      "2026-11-28T14:10:44.950Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1459,7 +1515,7 @@
     "publicado": "2026-11-18T10:28:38.166Z",
     "gancho": "Óculos com perna de sapo!",
     "postagens": [
-      "2026-12-11T21:10:00.000Z"
+      "2026-12-11T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1539,7 +1595,7 @@
     "publicado": "2026-11-18T08:59:19.504Z",
     "gancho": "Todo brinco à vista!",
     "postagens": [
-      "2026-11-29T14:10:00.000Z"
+      "2026-11-29T14:10:43.911Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
