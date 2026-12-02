@@ -1,5 +1,101 @@
 [
   {
+    "numero": 189,
+    "slug": "esguicho-pistola-8em1-sabao",
+    "titulo": "Esguicho pistola 8 jatos com reservatório de sabão para mangueira",
+    "categoria": "casa",
+    "resumo": "Ofertas úteis para cozinha e casa: esguicho de mangueira com 8 jatos e reservatório de sabão",
+    "fatos": [
+      "Esguicho tipo pistola para mangueira, em plástico verde e preto, de 21 cm por 14 cm",
+      "Um seletor na ponta alterna entre 8 tipos de jato",
+      "Tem um reservatório transparente de 100 ml para sabão ou fertilizante, que sai junto com a água",
+      "O gatilho tem trava: a água continua saindo sem precisar manter a mão apertada",
+      "Segundo o anúncio, o acoplamento é padrão e serve na maioria das mangueiras residenciais",
+      "Nas avaliações, algumas pessoas dizem que o reservatório poderia ser maior e que não veio o bico de engate rápido",
+      "No Mercado Livre, tem nota 4,6 com mais de 260 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/1Zu1JcQ"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg"
+    ],
+    "publicado": "2026-12-02T11:45:49.054Z",
+    "gancho": "Dedo na mangueira pra fazer jato."
+  },
+  {
+    "numero": 188,
+    "slug": "fruteira-2-andares-aramada",
+    "titulo": "Fruteira de mesa de 2 andares em metal com alça de madeira",
+    "categoria": "cozinha",
+    "resumo": "Organizando a bancada: fruteira de metal de 2 andares com alça de madeira",
+    "fatos": [
+      "Fruteira de mesa em metal preto, com dois cestos aramados (um menor em cima e um maior embaixo) e alça de madeira no alto",
+      "Mede cerca de 33 cm de altura, 27 cm de largura e 17,5 cm de profundidade",
+      "Segundo o anúncio, o ferro tem acabamento antiferrugem",
+      "Segundo o anúncio, serve para frutas, legumes, pães e outros itens da cozinha",
+      "Nas avaliações, várias pessoas dizem que ela é menor do que parece na foto",
+      "Na Shopee, tem nota 4,9 com mais de 18 mil avaliações e mais de 30 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/5qACSUAEeJ"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg",
+      "foto-6.jpg"
+    ],
+    "publicado": "2026-12-02T11:17:45.662Z",
+    "gancho": "Fruta espalhada pela bancada inteira."
+  },
+  {
+    "numero": 187,
+    "slug": "organizadores-acrilico-14-modulares",
+    "titulo": "Kit 14 organizadores de acrílico modulares para gaveta",
+    "categoria": "casa",
+    "resumo": "Organizando a gaveta: kit de 14 organizadores de acrílico em três tamanhos",
+    "fatos": [
+      "Kit com 14 organizadores de acrílico transparente, sem tampa, da marca Amobox",
+      "São três tamanhos: 8 pequenos (12 x 8,6 x 5,5 cm), 4 médios (24 x 8,6 x 5,5 cm) e 2 grandes (24 x 17,2 x 5,5 cm)",
+      "Segundo o anúncio, são empilháveis e modulares, e permitem várias combinações",
+      "Segundo o anúncio, servem para talheres, temperos, maquiagem, itens de higiene e material de escritório, e também na geladeira",
+      "Segundo o anúncio, o material é livre de BPA",
+      "Nas avaliações, uma pessoa diz que colheres grandes não cabem; as pequenas, sim",
+      "No Mercado Livre, tem nota 4,9 com quase 400 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/2TuVoBQ"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg",
+      "foto-6.jpg",
+      "foto-7.jpg",
+      "foto-8.jpg"
+    ],
+    "publicado": "2026-12-02T11:06:00.735Z",
+    "gancho": "Gaveta revirada toda vez que procura um garfo."
+  },
+  {
     "numero": 186,
     "slug": "petisqueira-natal-pinus",
     "titulo": "Petisqueira de Natal em madeira pinus (gorro, presente, estrela ou pinheiro)",
@@ -31,7 +127,12 @@
       "foto-9.jpg"
     ],
     "publicado": "2026-12-01T11:02:24.597Z",
-    "gancho": "Petisco em pote de plástico na ceia de Natal."
+    "gancho": "Petisco em pote de plástico na ceia de Natal.",
+    "postagens": [
+      "2026-12-04T23:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 185,
@@ -65,7 +166,12 @@
       "foto-8.jpg"
     ],
     "publicado": "2026-12-01T10:52:20.298Z",
-    "gancho": "Come rápido demais e espalha ração pelo chão."
+    "gancho": "Come rápido demais e espalha ração pelo chão.",
+    "postagens": [
+      "2026-12-16T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 184,
@@ -132,7 +238,12 @@
       "foto-7.jpg"
     ],
     "publicado": "2026-12-01T10:43:52.233Z",
-    "gancho": "Bancada lotada, sem lugar pra mais nada."
+    "gancho": "Bancada lotada, sem lugar pra mais nada.",
+    "postagens": [
+      "2026-12-16T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 182,
@@ -163,7 +274,12 @@
       "foto-6.jpg"
     ],
     "publicado": "2026-11-30T12:05:28.479Z",
-    "gancho": "Bandeja na cama com café da manhã pronto."
+    "gancho": "Bandeja na cama com café da manhã pronto.",
+    "postagens": [
+      "2026-12-17T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 181,
@@ -193,7 +309,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T11:13:01.705Z",
-    "gancho": "Saia midi de cintura alta, com fenda na frente."
+    "gancho": "Saia midi de cintura alta, com fenda na frente.",
+    "postagens": [
+      "2026-12-21T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 180,
@@ -459,7 +580,7 @@
       "foto-9.jpg"
     ],
     "publicado": "2026-12-01T10:59:17.766Z",
-    "gancho": "Guia embolada na mão a cada passeio."
+    "gancho": "Guia embolada na mão durante o passeio?!"
   },
   {
     "numero": 170,
@@ -525,7 +646,10 @@
     "publicado": "2026-11-26T15:59:32.524Z",
     "gancho": "Gaveta de talheres toda revirada.",
     "video": "video.mp4",
-    "capa": "capa.jpg"
+    "capa": "capa.jpg",
+    "postagens": [
+      "2026-12-17T21:10:00.000Z"
+    ]
   },
   {
     "numero": 168,
@@ -723,7 +847,7 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-26T15:58:15.126Z",
-    "gancho": "Onze potes de vidro com tampa de bambu."
+    "gancho": "Despensa cheia de pacote aberto?"
   },
   {
     "numero": 161,
@@ -790,7 +914,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-11-28T10:36:14.121Z",
-    "gancho": "Sisal na parede pro gato arranhar."
+    "gancho": "Sisal na parede pro gato arranhar.",
+    "postagens": [
+      "2026-12-18T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 159,
@@ -1209,7 +1338,7 @@
     "publicado": "2026-11-24T09:23:57.986Z",
     "gancho": "Tempero em saquinho?",
     "postagens": [
-      "2026-12-01T21:10:00.000Z"
+      "2026-12-01T21:10:41.615Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -2259,7 +2388,7 @@
     "publicado": "2026-11-12T13:40:43.804Z",
     "gancho": "Procurando a chave de novo no sofá?",
     "postagens": [
-      "2026-12-01T14:10:00.000Z"
+      "2026-12-01T14:10:39.067Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
