@@ -1,5 +1,96 @@
 [
   {
+    "numero": 192,
+    "slug": "petisqueira-giratoria-bambu-28cm",
+    "titulo": "Petisqueira giratória de bambu de 28 cm",
+    "categoria": "cozinha",
+    "resumo": "Achados de casa bonitos e acessíveis: petisqueira giratória de bambu, com quase 28 cm de diâmetro",
+    "fatos": [
+      "Petisqueira redonda de bambu com base giratória: o tampo gira 360 graus sem sair do lugar",
+      "Mede 27,6 cm de diâmetro e 2 cm de altura",
+      "Segundo o anúncio, é de bambu natural",
+      "Nas avaliações, várias pessoas dizem que ela gira bem e que é bem acabada",
+      "O anúncio também tem um kit com a tábua e 4 garfinhos",
+      "Na Shopee, tem nota 4,8 com mais de 580 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/5fqo4Ijf68"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg"
+    ],
+    "publicado": "2026-12-03T14:28:38.343Z",
+    "gancho": "Se esticando na mesa pra pegar o petisco."
+  },
+  {
+    "numero": 191,
+    "slug": "toca-pelucia-orelhinhas-pet",
+    "titulo": "Toca redonda com orelhinhas para gato ou cachorro pequeno",
+    "categoria": "pets",
+    "resumo": "Caminha para gato: toca redonda com orelhinhas, de 40 cm de altura, com almofada removível",
+    "fatos": [
+      "Toca redonda em formato de iglu, cinza, com duas orelhinhas no alto, para gato ou cachorro pequeno",
+      "Mede 40 cm de altura e 35 cm de largura",
+      "Tem uma almofada removível dentro",
+      "Segundo o anúncio, a base é antiderrapante",
+      "Segundo o anúncio, é lavável",
+      "No Mercado Livre, tem nota 4,7 com mais de 700 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/1PL2zjU"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg"
+    ],
+    "publicado": "2026-12-03T14:19:01.782Z",
+    "gancho": "Dormindo no piso gelado de novo."
+  },
+  {
+    "numero": 190,
+    "slug": "chapeu-panama-shantung-faixa-preta",
+    "titulo": "Chapéu panamá de palha shantung com faixa preta",
+    "categoria": "acessórios",
+    "resumo": "Acessórios que elevam o visual: chapéu panamá de palha sintética, com faixa preta e aba de 7 cm",
+    "fatos": [
+      "Chapéu estilo panamá em palha sintética shantung (fibra de celulose), na cor bege, com faixa preta elástica em volta da copa",
+      "A aba tem 7 cm e a copa tem 11 cm de altura",
+      "Tamanho único, para cabeça de 56 a 59 cm de circunferência",
+      "É unissex",
+      "Segundo o anúncio, é leve e tem estrutura firme",
+      "Nas avaliações, várias pessoas dizem que ele chegou dentro de uma caixa, sem amassar",
+      "A faixa preta tem uma etiqueta pequena da marca",
+      "O anúncio também tem as cores preto, caramelo, marrom, marfim e branco",
+      "Na Shopee, tem nota 4,8 com mais de 12 mil avaliações e mais de 20 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/20xVgOQhAy"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg"
+    ],
+    "publicado": "2026-12-03T14:11:19.897Z",
+    "gancho": "Sol batendo no rosto o dia inteiro."
+  },
+  {
     "numero": 189,
     "slug": "esguicho-pistola-8em1-sabao",
     "titulo": "Esguicho pistola 8 jatos com reservatório de sabão para mangueira",
@@ -28,7 +119,7 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-12-02T11:45:49.054Z",
-    "gancho": "Dedo na mangueira pra fazer jato."
+    "gancho": "Chega de dedo na mangueira pra fazer jato."
   },
   {
     "numero": 188,
@@ -59,7 +150,7 @@
       "foto-6.jpg"
     ],
     "publicado": "2026-12-02T11:17:45.662Z",
-    "gancho": "Fruta espalhada pela bancada inteira."
+    "gancho": "Frutas espalhadas na bancada nunca mais."
   },
   {
     "numero": 187,
@@ -3209,7 +3300,7 @@
     "publicado": "2026-11-02T15:52:16.951Z",
     "gancho": "Dar água pro cachorro na mão?",
     "postagens": [
-      "2026-12-02T14:10:00.000Z"
+      "2026-12-02T14:10:41.204Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
