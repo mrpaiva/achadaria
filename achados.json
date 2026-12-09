@@ -1,5 +1,117 @@
 [
   {
+    "numero": 210,
+    "slug": "botinhas-silicone-cachorro-kit-4",
+    "titulo": "Kit 4 botinhas de silicone para cachorro",
+    "categoria": "pets",
+    "resumo": "Rotina de cachorro: kit com 4 botinhas de silicone para o passeio, que lavam na água, segundo o anúncio",
+    "fatos": [
+      "Kit com 4 botinhas de silicone para cachorro, uma para cada pata, com tira de ajuste",
+      "Vem nas cores rosa, roxo, vermelho, azul e preto, e nos tamanhos P, M e G",
+      "Segundo o anúncio, a botinha é à prova de chuva, tem sola antiderrapante e lava na água",
+      "O anúncio traz uma tabela para medir a patinha antes de escolher o tamanho",
+      "O próprio anúncio pede para evitar o uso prolongado em dias quentes, porque o cachorro transpira pelas patas",
+      "Na Shopee, tem nota 4,8 com mais de 3 mil avaliações e mais de 7 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/6AnE0KNtVn"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg"
+    ],
+    "publicado": "2026-12-09T11:11:58.091Z",
+    "gancho": "Pegada de lama pela sala toda depois do passeio?"
+  },
+  {
+    "numero": 209,
+    "slug": "piscina-dobravel-cachorro-80x30",
+    "titulo": "Piscina dobrável para cachorro, 80 x 30 cm",
+    "categoria": "pets",
+    "resumo": "Rotina de cachorro: piscina dobrável de 80 x 30 cm para o cachorro se refrescar no calor",
+    "fatos": [
+      "Piscina dobrável de PVC azul para cachorro, com paredes firmes",
+      "Tem 80 cm de diâmetro e 30 cm de altura; o anúncio também vende a de 100 x 30 cm",
+      "Segundo o anúncio, a de 80 x 30 cm leva cerca de 120 litros",
+      "Segundo o anúncio, tem tampa para esvaziar a água e monta e desmonta sem ferramentas",
+      "Desmontada, ela dobra e fica pequena para guardar, segundo o anúncio",
+      "Na Shopee, tem nota 5,0 com mais de 500 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/3qPJE16iLq"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg"
+    ],
+    "publicado": "2026-12-09T11:27:17.515Z",
+    "gancho": "Calor de dezembro e o Paçoca já tem onde se refrescar."
+  },
+  {
+    "numero": 208,
+    "slug": "cama-elevada-cachorro-tela-respiravel",
+    "titulo": "Cama elevada para cachorro com estrutura de metal e tela respirável",
+    "categoria": "pets",
+    "resumo": "Rotina de cachorro: cama elevada de metal com tela de malha, que deixa o cachorro longe do piso",
+    "fatos": [
+      "Cama suspensa para cachorro e gato, com estrutura de metal preta e tela de malha preta",
+      "Segundo o anúncio, a tela é respirável e pode ser lavada direto na água",
+      "Tem 4 tamanhos: P, de 64 x 58 x 15 cm; M, de 85 x 61 x 15 cm; G, de 102 x 70 x 20 cm; e GG, de 125 x 68 x 20 cm",
+      "Segundo o anúncio, a P aguenta até 10 kg, a M até 25 kg, a G até 35 kg e a GG até 55 kg",
+      "Os pés têm ponteira antiderrapante, segundo o anúncio",
+      "Na Shopee, tem nota 4,9 com mais de 550 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/80EsBeVKHi"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg"
+    ],
+    "publicado": "2026-12-09T11:07:40.055Z",
+    "gancho": "Cama suspensa: o Paçoca longe do piso quente."
+  },
+  {
+    "numero": 207,
+    "slug": "organizador-panelas-ajustavel-7-niveis",
+    "titulo": "Organizador ajustável de panelas, frigideiras e tampas",
+    "categoria": "cozinha",
+    "resumo": "Organizando a cozinha: organizador de panelas que, segundo o anúncio, estica de 30 a 58 cm, com panelas e tampas em pé",
+    "fatos": [
+      "Organizador de metal preto com divisórias em pé, para guardar panelas, frigideiras e tampas na gaveta ou no armário",
+      "Segundo o anúncio, ele estica de 30 a 58 cm de comprimento",
+      "Segundo o anúncio, a altura das divisórias é regulável",
+      "Segundo o anúncio, monta por encaixe, sem parafusos e sem ferramentas",
+      "Segundo o anúncio, é de aço carbono com pintura epóxi preta fosca",
+      "Na Shopee, tem nota 4,9 com mais de 670 avaliações e mais de 2 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/4B29caFasN"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg"
+    ],
+    "publicado": "2026-12-09T11:11:33.109Z",
+    "gancho": "Panela empilhada desaba."
+  },
+  {
     "numero": 206,
     "slug": "pelucias-macaco-apito-cachorro-kit-2",
     "titulo": "Kit 2 pelúcias com apito para cachorro: macaco e macaca",
@@ -25,7 +137,7 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-07T12:10:55.384Z",
-    "gancho": "Chinelo roído pelo cachorro outra vez."
+    "gancho": "Chinelo roído pelo cachorro outra vez?"
   },
   {
     "numero": 205,
@@ -56,7 +168,7 @@
     "publicado": "2026-12-07T12:01:31.650Z",
     "gancho": "Tampa quente pingando na bancada toda.",
     "postagens": [
-      "2026-12-12T21:10:00.000Z"
+      "2027-01-05T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -88,7 +200,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-07T12:07:27.010Z",
-    "gancho": "Rejunte encardido e você de joelho com escovinha?"
+    "gancho": "Rejunte encardido e você de joelho com escovinha?",
+    "postagens": [
+      "2026-12-23T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 203,
@@ -116,7 +233,7 @@
       "foto-3.jpg"
     ],
     "publicado": "2026-12-07T11:52:01.412Z",
-    "gancho": "Chega de guia arrancada da mão no primeiro tranco!"
+    "gancho": "Chega de braço puxado no primeiro tranco!"
   },
   {
     "numero": 202,
@@ -148,7 +265,7 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-05T09:03:49.363Z",
-    "gancho": "Cesto da air fryer com gordura grudada."
+    "gancho": "Chega de gordura grudada na air fryer!"
   },
   {
     "numero": 201,
@@ -272,7 +389,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-05T09:02:52.441Z",
-    "gancho": "Gato escapando pela porta de novo?"
+    "gancho": "Gato escapando pela porta de novo?",
+    "postagens": [
+      "2026-12-24T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 197,
@@ -337,7 +459,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-04T11:52:20.944Z",
-    "gancho": "Saia fina sem forro fica transparente na luz."
+    "gancho": "Saia fina sem forro fica transparente na luz.",
+    "postagens": [
+      "2026-12-31T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 195,
@@ -502,7 +629,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-12-03T14:19:01.782Z",
-    "gancho": "Nada de gato dormindo no chão gelado!"
+    "gancho": "Nada de gato dormindo no chão gelado!",
+    "postagens": [
+      "2026-12-24T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 190,
@@ -534,7 +666,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-03T14:11:19.897Z",
-    "gancho": "Sol da praia batendo no rosto o dia inteiro."
+    "gancho": "Sol da praia batendo no rosto o dia inteiro.",
+    "postagens": [
+      "2026-12-25T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 189,
@@ -640,7 +777,12 @@
       "foto-8.jpg"
     ],
     "publicado": "2026-12-02T11:06:00.735Z",
-    "gancho": "Gaveta revirada toda vez que procura um garfo?"
+    "gancho": "Gaveta revirada toda vez que procura um garfo?",
+    "postagens": [
+      "2026-12-27T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 186,
@@ -753,7 +895,12 @@
       "foto-10.jpg"
     ],
     "publicado": "2026-12-01T10:59:56.803Z",
-    "gancho": "Mesa de todo dia não combina com a ceia."
+    "gancho": "Mesa de todo dia não combina com a ceia.",
+    "postagens": [
+      "2026-12-22T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 183,
@@ -787,7 +934,7 @@
     "publicado": "2026-12-01T10:43:52.233Z",
     "gancho": "Bancada lotada, sem lugar pra mais nada.",
     "postagens": [
-      "2026-12-16T21:10:00.000Z"
+      "2027-01-06T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1793,7 +1940,7 @@
     "publicado": "2026-11-25T10:22:08.447Z",
     "gancho": "Mesa pra quatro posta com um jogo só.",
     "postagens": [
-      "2026-12-08T14:10:00.000Z"
+      "2026-12-08T14:10:48.310Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -2170,7 +2317,7 @@
     "publicado": "2026-11-19T09:19:39.439Z",
     "gancho": "Pronta pro casamento com essa clutch!",
     "postagens": [
-      "2026-12-08T21:10:00.000Z"
+      "2026-12-08T21:10:47.970Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -2278,7 +2425,7 @@
     "publicado": "2026-11-18T10:32:24.712Z",
     "gancho": "Capivara no pé!",
     "postagens": [
-      "2026-12-14T21:10:00.000Z"
+      "2027-01-06T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
