@@ -1,5 +1,101 @@
 [
   {
+    "numero": 224,
+    "slug": "pneu-puxador-cabo-guerra-cachorro",
+    "titulo": "Pneu puxador com corda e alça para cabo de guerra com o cachorro",
+    "categoria": "pets",
+    "resumo": "Rotina de cachorro: pneu puxador de borracha com corda e manopla para brincar de cabo de guerra",
+    "fatos": [
+      "Brinquedo de cabo de guerra para cachorro: um pneu de borracha preso numa corda com manopla emborrachada na ponta",
+      "Segundo o anúncio, o pneu é de borracha maciça atóxica",
+      "Segundo o anúncio, a manopla emborrachada dá mais firmeza e evita que o brinquedo escorregue da mão",
+      "Tem 3 tamanhos, de 60, 90 e 120 cm, e o pneu tem 12 cm",
+      "Vem em 4 cores de corda: preta, vermelha, azul e rosa",
+      "Na Shopee, tem nota 4,9 com mais de 800 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Shopee",
+        "url": "https://s.shopee.com.br/115MHYGkWG"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg",
+      "foto-6.jpg"
+    ],
+    "publicado": "2026-12-18T12:16:33.991Z",
+    "gancho": "Tô chocada: pneu que o Paçoca não larga."
+  },
+  {
+    "numero": 223,
+    "slug": "alicate-unha-pet-led-lixa",
+    "titulo": "Alicate de unha para cães e gatos com luz LED e lixa (Crowley)",
+    "categoria": "pets",
+    "resumo": "Para cachorro: alicate de unha com luz LED e lixa embutida; segundo o anúncio, a luz ajuda a ver a parte sensível da unha",
+    "fatos": [
+      "Alicate cortador de unha para cães e gatos, da Crowley, com luz LED",
+      "Segundo o anúncio, a luz LED ajuda a ver a região sensível da unha",
+      "Segundo o anúncio, as lâminas são de aço inoxidável e ele tem trava de segurança e mola de abertura",
+      "A capa protetora recolhe as aparas da unha durante o corte, segundo o anúncio",
+      "Segundo a ficha, tem 14 cm e lixa de unha embutida",
+      "Funciona com pilhas, que vêm inclusas; a ficha diz que não é elétrico",
+      "Nas fotos aparece em branco com laranja e em verde com branco",
+      "Uma avaliação diz que, em unha preta, a luz não mostra até onde dá para cortar",
+      "O anúncio orienta cortar só a pontinha, longe do sabugo, e em unha escura ir aos poucos",
+      "No Mercado Livre, tem nota 4,9 com mais de 600 avaliações e mais de mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/1E2DpH4"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg"
+    ],
+    "publicado": "2026-12-18T12:17:42.352Z",
+    "gancho": "Descobri o alicate de unha com luz."
+  },
+  {
+    "numero": 222,
+    "slug": "sapatilha-lacinho-leve",
+    "titulo": "Sapatilha feminina de bico redondo com lacinho (Moleca)",
+    "categoria": "calçados",
+    "resumo": "Como escolher produtos baratos bons: sapatilha de bico redondo com lacinho, da Moleca; segundo o anúncio, sola emborrachada e antiderrapante",
+    "fatos": [
+      "Sapatilha feminina da Moleca, de bico redondo, com um laço no cabedal",
+      "Segundo a descrição, o material é sintético, com acabamento de camurça e napa",
+      "Segundo o anúncio, tem palmilha confortável e solado emborrachado e antiderrapante",
+      "A tabela de medidas do anúncio vai do 33 ao 40, para pé de 22 a 26,5 cm de comprimento",
+      "Nas fotos aparece na cor preta e em nude",
+      "No Mercado Livre, tem nota 4,9 com mais de 2 mil avaliações e mais de 10 mil vendidos"
+    ],
+    "links": [
+      {
+        "loja": "Mercado Livre",
+        "url": "https://meli.la/2QW6uCn"
+      }
+    ],
+    "imagens": [
+      "foto-1.jpg",
+      "foto-2.jpg",
+      "foto-3.jpg",
+      "foto-4.jpg",
+      "foto-5.jpg",
+      "foto-6.jpg"
+    ],
+    "publicado": "2026-12-18T12:23:26.742Z",
+    "gancho": "Nunca compre sapatilha sem olhar a sola."
+  },
+  {
     "numero": 221,
     "slug": "cobre-alimentos-tela-kit4",
     "titulo": "Kit 4 cobre-alimentos de tela (38 x 38 cm)",
@@ -28,7 +124,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-12-17T10:31:30.511Z",
-    "gancho": "Bolo na mesa, coberto pela tela fininha."
+    "gancho": "Bolo na mesa, coberto pela tela fininha.",
+    "postagens": [
+      "2027-01-02T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 220,
@@ -61,7 +162,12 @@
       "foto-6.jpg"
     ],
     "publicado": "2026-12-17T10:15:04.984Z",
-    "gancho": "Tô chocada: o chinelo roído de novo."
+    "gancho": "Tô chocada: o chinelo roído de novo.",
+    "postagens": [
+      "2027-01-08T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 219,
@@ -92,7 +198,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-17T10:13:49.915Z",
-    "gancho": "Descobri um escorredor de fritura com grade."
+    "gancho": "Descobri um escorredor de fritura com grade.",
+    "postagens": [
+      "2027-01-02T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 218,
@@ -127,7 +238,12 @@
       "foto-6.jpg"
     ],
     "publicado": "2026-12-17T10:13:06.222Z",
-    "gancho": "Nunca compre limpa-patas sem olhar o silicone."
+    "gancho": "Nunca compre limpa-patas sem olhar o silicone.",
+    "postagens": [
+      "2027-01-03T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 216,
@@ -158,7 +274,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-14T12:11:29.721Z",
-    "gancho": "Ração escondida nas tiras, e ele fareja tudo."
+    "gancho": "Ração escondida nas tiras, e ele fareja tudo.",
+    "postagens": [
+      "2027-01-07T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 215,
@@ -190,7 +311,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-14T12:03:44.920Z",
-    "gancho": "Tô chocada com a água voltando pra cuba."
+    "gancho": "Tô chocada com a água voltando pra cuba.",
+    "postagens": [
+      "2027-01-03T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 214,
@@ -221,7 +347,12 @@
       "foto-3.jpg"
     ],
     "publicado": "2026-12-14T11:48:09.573Z",
-    "gancho": "Descobri um tapete que gela sem tomada."
+    "gancho": "Descobri um tapete que gela sem tomada.",
+    "postagens": [
+      "2027-01-01T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 213,
@@ -253,7 +384,12 @@
       "foto-5.jpg"
     ],
     "publicado": "2026-12-14T11:40:57.464Z",
-    "gancho": "Antes de comprar tábua de passar, repara nisso."
+    "gancho": "Antes de comprar tábua de passar, repara nisso.",
+    "postagens": [
+      "2027-01-04T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 212,
@@ -320,7 +456,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-11T10:48:23.770Z",
-    "gancho": "Nunca compre tapete de lamber sem ver isso."
+    "gancho": "Nunca compre tapete de lamber sem ver isso.",
+    "postagens": [
+      "2027-01-17T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 210,
@@ -348,7 +489,12 @@
       "foto-3.jpg"
     ],
     "publicado": "2026-12-09T11:11:58.091Z",
-    "gancho": "Tô chocada com o Paçoca de botinha."
+    "gancho": "Tô chocada com o Paçoca de botinha.",
+    "postagens": [
+      "2026-12-31T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 209,
@@ -409,7 +555,12 @@
       "foto-3.jpg"
     ],
     "publicado": "2026-12-09T11:07:40.055Z",
-    "gancho": "Descobri uma cama suspensa pro cachorro."
+    "gancho": "Descobri uma cama suspensa pro cachorro.",
+    "postagens": [
+      "2027-01-08T14:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 207,
@@ -467,7 +618,7 @@
     "publicado": "2026-12-07T12:10:55.384Z",
     "gancho": "Chinelo como brinquedo do cachorro, eu sei.",
     "postagens": [
-      "2026-12-26T21:10:00.000Z"
+      "2026-12-29T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -952,7 +1103,12 @@
       "foto-4.jpg"
     ],
     "publicado": "2026-12-03T14:28:38.343Z",
-    "gancho": "Essa petisqueira giratória já vendeu mil."
+    "gancho": "Essa petisqueira giratória já vendeu mil.",
+    "postagens": [
+      "2027-01-04T21:10:00.000Z"
+    ],
+    "video": "video.mp4",
+    "capa": "capa.jpg"
   },
   {
     "numero": 191,
@@ -984,7 +1140,7 @@
     "publicado": "2026-12-03T14:19:01.782Z",
     "gancho": "Antes de comprar toca pro gato, repara nisso.",
     "postagens": [
-      "2026-12-24T21:10:00.000Z"
+      "2026-12-29T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1250,7 +1406,7 @@
     "publicado": "2026-12-01T10:59:56.803Z",
     "gancho": "Essa toalha de Natal já vendeu 6 mil.",
     "postagens": [
-      "2026-12-22T21:10:00.000Z"
+      "2026-12-23T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1323,7 +1479,7 @@
     "publicado": "2026-11-30T12:05:28.479Z",
     "gancho": "Descobri uma bandeja de café com pés dobráveis.",
     "postagens": [
-      "2026-12-17T14:10:00.000Z"
+      "2026-12-17T14:10:43.155Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1634,7 +1790,7 @@
     "publicado": "2026-12-01T10:59:17.766Z",
     "gancho": "Guia de corda enrolada no pulso, eu sei.",
     "postagens": [
-      "2026-12-20T21:10:00.000Z"
+      "2027-01-09T14:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -1703,7 +1859,7 @@
     "publicado": "2026-11-26T15:59:32.524Z",
     "gancho": "Tô chocada com essa gaveta de talheres.",
     "postagens": [
-      "2026-12-17T21:10:00.000Z"
+      "2026-12-17T21:10:48.805Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -2851,7 +3007,7 @@
     "publicado": "2026-11-18T10:28:38.166Z",
     "gancho": "Óculos com perna de sapo!",
     "postagens": [
-      "2026-12-23T21:10:00.000Z"
+      "2026-12-30T21:10:00.000Z"
     ],
     "video": "video.mp4",
     "capa": "capa.jpg"
@@ -5336,7 +5492,8 @@
     ],
     "publicado": "2026-10-19T11:03:48.650Z",
     "postagens": [
-      "2026-11-06T11:10:50.646Z"
+      "2026-11-06T11:10:50.646Z",
+      "2027-01-09T21:10:00.000Z"
     ],
     "gancho": "100 brigadeiros enrolados um por um?",
     "video": "video.mp4",
